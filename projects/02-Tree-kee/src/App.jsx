@@ -5,8 +5,7 @@ import { Square } from '../components/Square.jsx'
 import { TURNS, WINNER_COMBOS } from '../constants.js'
 import { WinnerModal } from '../components/WinnerModal.jsx'
 
-function App() {
-
+function App () {
   const [board, setBoard] = useState(() => {
     const boardFromStorage = window.localStorage.getItem('board')
     if (boardFromStorage) return JSON.parse(boardFromStorage)
@@ -46,18 +45,18 @@ function App() {
   }
 
   const updateBoard = (index) => {
-    //no actualizar si ya hay valor asigando
+    // No actualizar si ya hay valor asigando
     if (board[index] || winner) return
 
-    //actualizar tablero
+    // Actualizar tablero
     const newBoard = [...board]
     newBoard[index] = turn
     setBoard(newBoard)
 
-    //cambiar turno
+    // Cambiar turno
     const newTurn = turn === TURNS.X ? TURNS.O : TURNS.X
     setTurn(newTurn)
-    //Gaurdar Partida
+    // Gaurdar Partida
     window.localStorage.setItem('board', JSON.stringify(newBoard))
     window.localStorage.setItem('turn', newTurn)
     const newWinner = checkWinner(newBoard)
@@ -88,7 +87,7 @@ function App() {
           })
         }
       </section>
-      <section className="turn">
+      <section className='turn'>
         <Square isSelected={turn === TURNS.X}>{TURNS.X}</Square>
         <Square isSelected={turn === TURNS.O}>{TURNS.O}</Square>
       </section>
