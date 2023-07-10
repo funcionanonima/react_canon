@@ -1,0 +1,442 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/e2Jd0sYMCe6qvMbswGQbM0Mzxt0.jpg",
+            "id": 385687,
+            "title": "Fast X",
+            "original_language": "en",
+            "original_title": "Fast X",
+            "overview": "Over many missions and against impossible odds, Dom Toretto and his family have outsmarted, out-nerved and outdriven every foe in their path. Now, they confront the most lethal opponent they've ever faced: A terrifying threat emerging from the shadows of the past who's fueled by blood revenge, and who is determined to shatter this family and destroy everything—and everyone—that Dom loves, forever.",
+            "poster_path": "/fiVW06jE7z9YnO4trhaMEdclSiC.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "popularity": 4156.935,
+            "release_date": "2023-05-17",
+            "video": false,
+            "vote_average": 7.338,
+            "vote_count": 2368
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fhquRW28vRZHr26orSaFFnhYIA0.jpg",
+            "id": 697843,
+            "title": "Extraction 2",
+            "original_language": "en",
+            "original_title": "Extraction 2",
+            "overview": "Tasked with extracting a family who is at the mercy of a Georgian gangster, Tyler Rake infiltrates one of the world's deadliest prisons in order to save them. But when the extraction gets hot, and the gangster dies in the heat of battle, his equally ruthless brother tracks down Rake and his team to Vienna, in order to get revenge.",
+            "poster_path": "/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "popularity": 1904.432,
+            "release_date": "2023-06-09",
+            "video": false,
+            "vote_average": 7.605,
+            "vote_count": 1138
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2I5eBh98Q4aPq8WdQrHdTC8ARhY.jpg",
+            "id": 569094,
+            "title": "Spider-Man: Across the Spider-Verse",
+            "original_language": "en",
+            "original_title": "Spider-Man: Across the Spider-Verse",
+            "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse’s very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+            "poster_path": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                28,
+                12,
+                16,
+                878
+            ],
+            "popularity": 1848.739,
+            "release_date": "2023-05-31",
+            "video": false,
+            "vote_average": 8.561,
+            "vote_count": 1980
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/35z8hWuzfFUZQaYog8E9LsXW3iI.jpg",
+            "id": 335977,
+            "title": "Indiana Jones and the Dial of Destiny",
+            "original_language": "en",
+            "original_title": "Indiana Jones and the Dial of Destiny",
+            "overview": "Finding himself in a new era, approaching retirement, Indy wrestles with fitting into a world that seems to have outgrown him. But as the tentacles of an all-too-familiar evil return in the form of an old rival, Indy must don his hat and pick up his whip once more to make sure an ancient and powerful artifact doesn't fall into the wrong hands.",
+            "poster_path": "/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                12,
+                28,
+                14
+            ],
+            "popularity": 775.66,
+            "release_date": "2023-06-28",
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 366
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xtfWbTlLS7gPwuB8nHOex8KoxK6.jpg",
+            "id": 114472,
+            "name": "Secret Invasion",
+            "original_language": "en",
+            "original_name": "Secret Invasion",
+            "overview": "Nick Fury and Talos discover a faction of shapeshifting Skrulls who have been infiltrating Earth for years.",
+            "poster_path": "/3rINdUPSy9AklJg74jWHOyUXuZd.jpg",
+            "media_type": "tv",
+            "genre_ids": [
+                18,
+                10765,
+                10759
+            ],
+            "popularity": 1592.57,
+            "first_air_date": "2023-06-21",
+            "vote_average": 7.9,
+            "vote_count": 213,
+            "origin_country": [
+                "US"
+            ]
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uBbxU8JEgLBkmALGEKJnoeAzLRp.jpg",
+            "id": 71912,
+            "name": "The Witcher",
+            "original_language": "en",
+            "original_name": "The Witcher",
+            "overview": "Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world where people often prove more wicked than beasts.",
+            "poster_path": "/cZ0d3rtvXPVvuiX22sP79K3Hmjz.jpg",
+            "media_type": "tv",
+            "genre_ids": [
+                18,
+                10759,
+                10765
+            ],
+            "popularity": 1538.285,
+            "first_air_date": "2019-12-20",
+            "vote_average": 8.2,
+            "vote_count": 4791,
+            "origin_country": [
+                "US"
+            ]
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fgw4rFs4XMWdJTWp1eMacHKQqbZ.jpg",
+            "id": 603692,
+            "title": "John Wick: Chapter 4",
+            "original_language": "en",
+            "original_title": "John Wick: Chapter 4",
+            "overview": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
+            "poster_path": "/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                28,
+                53,
+                80
+            ],
+            "popularity": 1876.739,
+            "release_date": "2023-03-22",
+            "video": false,
+            "vote_average": 7.855,
+            "vote_count": 3496
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u17VLZqWFbeJsj1HpvB6QOOHvlC.jpg",
+            "id": 455476,
+            "title": "Knights of the Zodiac",
+            "original_language": "en",
+            "original_title": "Knights of the Zodiac",
+            "overview": "When a headstrong street orphan, Seiya, in search of his abducted sister unwittingly taps into hidden powers, he discovers he might be the only person alive who can protect a reincarnated goddess, sent to watch over humanity. Can he let his past go and embrace his destiny to become a Knight of the Zodiac?",
+            "poster_path": "/qW4crfED8mpNDadSmMdi7ZDzhXF.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                14,
+                28,
+                12
+            ],
+            "popularity": 1712.12,
+            "release_date": "2023-04-27",
+            "video": false,
+            "vote_average": 6.514,
+            "vote_count": 285
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nniZPBIfrep9wbx0l1529RHXeD8.jpg",
+            "id": 502356,
+            "title": "The Super Mario Bros. Movie",
+            "original_language": "en",
+            "original_title": "The Super Mario Bros. Movie",
+            "overview": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.",
+            "poster_path": "/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                16,
+                10751,
+                12,
+                14,
+                35
+            ],
+            "popularity": 1567.974,
+            "release_date": "2023-04-05",
+            "video": false,
+            "vote_average": 7.795,
+            "vote_count": 5360
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fEe2csLOUsTyaLdCccVJfFeJzhx.jpg",
+            "id": 298618,
+            "title": "The Flash",
+            "original_language": "en",
+            "original_title": "The Flash",
+            "overview": "When his attempt to save his family inadvertently alters the future, Barry Allen becomes trapped in a reality in which General Zod has returned and there are no Super Heroes to turn to. In order to save the world that he is in and return to the future that he knows, Barry's only hope is to race for his life. But will making the ultimate sacrifice be enough to reset the universe?",
+            "poster_path": "/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                878,
+                28,
+                12
+            ],
+            "popularity": 915.012,
+            "release_date": "2023-06-13",
+            "video": false,
+            "vote_average": 6.713,
+            "vote_count": 721
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1V4SPkV3bQvl85zK4FqwTzdfBs4.jpg",
+            "id": 125988,
+            "name": "Silo",
+            "original_language": "en",
+            "original_name": "Silo",
+            "overview": "In a ruined and toxic future, a community exists in a giant underground silo that plunges hundreds of stories deep. There, men and women live in a society full of regulations they believe are meant to protect them.",
+            "poster_path": "/zBx1X06G1OlndbXTCZI13FECNz2.jpg",
+            "media_type": "tv",
+            "genre_ids": [
+                10765,
+                18
+            ],
+            "popularity": 996.232,
+            "first_air_date": "2023-05-04",
+            "vote_average": 8.283,
+            "vote_count": 295,
+            "origin_country": [
+                "GB",
+                "US"
+            ]
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cSYLX73WskxCgvpN3MtRkYUSj1T.jpg",
+            "id": 976573,
+            "title": "Elemental",
+            "original_language": "en",
+            "original_title": "Elemental",
+            "overview": "In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy will discover something elemental: how much they have in common.",
+            "poster_path": "/8riWcADI1ekEiBguVB9vkilhiQm.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                16,
+                35,
+                10751,
+                14,
+                10749
+            ],
+            "popularity": 1391.675,
+            "release_date": "2023-06-14",
+            "video": false,
+            "vote_average": 7.467,
+            "vote_count": 314
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4pNlHx6ytdYBDs94PgcS0wQkbc4.jpg",
+            "id": 76600,
+            "title": "Avatar: The Way of Water",
+            "original_language": "en",
+            "original_title": "Avatar: The Way of Water",
+            "overview": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+            "poster_path": "/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                878,
+                12,
+                28
+            ],
+            "popularity": 951.446,
+            "release_date": "2022-12-14",
+            "video": false,
+            "vote_average": 7.678,
+            "vote_count": 8976
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4QpKxH614YFIsmiIBVUbsnG2H8w.jpg",
+            "id": 961323,
+            "title": "Nimona",
+            "original_language": "en",
+            "original_title": "Nimona",
+            "overview": "A knight framed for a tragic crime teams with a scrappy, shape-shifting teen to prove his innocence.",
+            "poster_path": "/2NQljeavtfl22207D1kxLpa4LS3.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                16,
+                878,
+                28,
+                12,
+                14
+            ],
+            "popularity": 125.429,
+            "release_date": "2023-06-23",
+            "video": false,
+            "vote_average": 8.036,
+            "vote_count": 97
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wZMY9X8jtSS5GXFue2lvhgaJkii.jpg",
+            "id": 42009,
+            "name": "Black Mirror",
+            "original_language": "en",
+            "original_name": "Black Mirror",
+            "overview": "Over the last ten years, technology has transformed almost every aspect of our lives before we've had time to stop and question it. In every home; on every desk; in every palm - a plasma screen; a monitor; a smartphone - a black mirror of our 21st Century existence.",
+            "poster_path": "/5UaYsGZOFhjFDwQh6GuLjjA1WlF.jpg",
+            "media_type": "tv",
+            "genre_ids": [
+                10765,
+                18,
+                9648
+            ],
+            "popularity": 496.316,
+            "first_air_date": "2011-12-04",
+            "vote_average": 8.312,
+            "vote_count": 4182,
+            "origin_country": [
+                "GB"
+            ]
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qWQSnedj0LCUjWNp9fLcMtfgadp.jpg",
+            "id": 667538,
+            "title": "Transformers: Rise of the Beasts",
+            "original_language": "en",
+            "original_title": "Transformers: Rise of the Beasts",
+            "overview": "When a new threat capable of destroying the entire planet emerges, Optimus Prime and the Autobots must team up with a powerful faction known as the Maximals. With the fate of humanity hanging in the balance, humans Noah and Elena will do whatever it takes to help the Transformers as they engage in the ultimate battle to save Earth.",
+            "poster_path": "/gPbM0MK8CP8A174rmUwGsADNYKD.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                28,
+                12,
+                878
+            ],
+            "popularity": 1609.92,
+            "release_date": "2023-06-06",
+            "video": false,
+            "vote_average": 7.22,
+            "vote_count": 553
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pcOLnrncuB9azJPiPqtuwukKbLL.jpg",
+            "id": 198102,
+            "name": "Hijack",
+            "original_language": "en",
+            "original_name": "Hijack",
+            "overview": "When Flight KA29 is hijacked during its seven-hour journey from Dubai to London, Sam Nelson—an accomplished corporate negotiator—tries using his professional skills to save everyone on board. Will this high-risk strategy be his undoing?",
+            "poster_path": "/szDEqqarPi3YqiPLevm7LObYrDJ.jpg",
+            "media_type": "tv",
+            "genre_ids": [
+                18
+            ],
+            "popularity": 462.013,
+            "first_air_date": "2023-06-27",
+            "vote_average": 9.032,
+            "vote_count": 31,
+            "origin_country": [
+                "US"
+            ]
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
+            "id": 882569,
+            "title": "Guy Ritchie's The Covenant",
+            "original_language": "en",
+            "original_title": "Guy Ritchie's The Covenant",
+            "overview": "During the war in Afghanistan, a local interpreter risks his own life to carry an injured sergeant across miles of grueling terrain.",
+            "poster_path": "/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                10752,
+                28,
+                53
+            ],
+            "popularity": 673.941,
+            "release_date": "2023-04-19",
+            "video": false,
+            "vote_average": 7.817,
+            "vote_count": 917
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+            "id": 85937,
+            "name": "Demon Slayer: Kimetsu no Yaiba",
+            "original_language": "ja",
+            "original_name": "鬼滅の刃",
+            "overview": "It is the Taisho Period in Japan. Tanjiro, a kindhearted boy who sells charcoal for a living, finds his family slaughtered by a demon. To make matters worse, his younger sister Nezuko, the sole survivor, has been transformed into a demon herself. Though devastated by this grim reality, Tanjiro resolves to become a “demon slayer” so that he can turn his sister back into a human, and kill the demon that massacred his family.",
+            "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+            "media_type": "tv",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "popularity": 149.806,
+            "first_air_date": "2019-04-06",
+            "vote_average": 8.7,
+            "vote_count": 5379,
+            "origin_country": [
+                "JP"
+            ]
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/35OoC3JxHXrAOg4FAa2DrPCzUX9.jpg",
+            "id": 1010581,
+            "title": "My Fault",
+            "original_language": "es",
+            "original_title": "Culpa mía",
+            "overview": "Noah must leave her city, boyfriend, and friends to move into William Leister's mansion, the flashy and wealthy husband of her mother Rafaela. As a proud and independent 17 year old, Noah resists living in a mansion surrounded by luxury. However, it is there where she meets Nick, her new stepbrother, and the clash of their strong personalities becomes evident from the very beginning.",
+            "poster_path": "/w46Vw536HwNnEzOa7J24YH9DPRS.jpg",
+            "media_type": "movie",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "popularity": 1140.154,
+            "release_date": "2023-06-08",
+            "video": false,
+            "vote_average": 8.252,
+            "vote_count": 1026
+        }
+    ],
+    "total_pages": 1000,
+    "total_results": 20000
+}
