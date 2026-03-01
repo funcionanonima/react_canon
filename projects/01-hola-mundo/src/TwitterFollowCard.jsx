@@ -1,6 +1,8 @@
 import { useState } from 'react'
 
 export function TwitterFollowCard({ formatUserName, userName, name, isFollowing }) {
+    const initial = userName.charAt(0).toUpperCase()
+    const localAvatar = `data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23646cff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='50' fill='white'>${initial}</text></svg>`
 
     const [following, setFollowing] = useState(isFollowing)
 
@@ -18,7 +20,7 @@ export function TwitterFollowCard({ formatUserName, userName, name, isFollowing 
                 <img
                     className='tw-followCard-avatar'
                     alt='El avatar de cdg'
-                    src={`https://unavatar.io/${userName}`}
+                    src={localAvatar}
                 />
                 <div className='tw-followCard-info'>
                     <strong>{name}</strong>
