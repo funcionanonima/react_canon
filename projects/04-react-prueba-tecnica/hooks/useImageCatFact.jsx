@@ -16,7 +16,7 @@ export const useImageCatFact = ({ fact }) => {
 
     // Si hay algo.. continua
     const terms = fact.split(' ', 3).join(' ')
-    const endPoint = `${IMG_ENDPOINT}${terms}?width=300`
+    const endPoint = `${IMG_ENDPOINT}${terms}`
     const newImage = async () => {
       setImage(await getImageByFact({ endPoint }))
       setLoading(false)
