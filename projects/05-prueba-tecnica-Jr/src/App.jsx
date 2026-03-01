@@ -16,7 +16,7 @@ function App() {
 
   const handleOnSubmit = e => {
     // Alternativa a useRef || "forma" controlada, en caso de tener varios inputs por capturar
-    //const fields = Object.fromEntries(new FormData(e.target))
+    // Const fields = Object.fromEntries(new FormData(e.target))
     e.preventDefault()
     getMovies({ queryString })
   }
@@ -47,15 +47,15 @@ function App() {
         <h1>Movie's Finder</h1>
         <form onSubmit={handleOnSubmit}>
           <input
-            style={{ border: '1px solid white', borderColor: error ? 'red' : 'white' }}
+            style={{ border: '1px solid black', borderColor: error ? 'red' : 'black' }}
             onChange={handleOnChange}
             value={queryString}
             name='query'
-            type="text"
+            type='text'
             placeholder='Avengerz, Matrix...'
           />
           {/* <input name='query2' type="text" placeholder='Avengerz, Matrix...' /> */}
-          <input type="checkbox" name="sort" onChange={handleOnSort} checked={sort} />
+          <input type='checkbox' name='sort' onChange={handleOnSort} checked={sort} />
           <button type='submit'>Buscar</button>
         </form>
         {error && <p style={{ color: 'red' }}>{error}</p>}
@@ -63,10 +63,8 @@ function App() {
       <main>
         {
           loading
-            ?
-            <Loading />
-            :
-            <Movies movies={movies} />
+            ? <Loading />
+            : <Movies movies={movies} />
         }
       </main>
     </div>

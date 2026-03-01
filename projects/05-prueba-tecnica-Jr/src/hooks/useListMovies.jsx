@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useRef, useState } from "react"
+import { useCallback, useMemo, useRef, useState } from 'react'
 
 import { getMovies as queryResponse } from '../services/calls'
 
@@ -7,7 +7,7 @@ export const useListMovies = ({ queryString, sort }) => {
 
   const previousSearch = useRef(queryString)
 
-  // Se inyecta el parametro en lugar de apsarlo al useMemo 
+  // Se inyecta el parametro en lugar de apsarlo al useMemo
   // Asi se logra renderizar el metodo una unica vez
   const getMovies = useCallback(async ({ queryString }) => {
     if (previousSearch.current === queryString) return

@@ -1,5 +1,5 @@
 export const Loading = () => {
-    return (
-        <div className='lds-dual-ring' />
-    )
+  return (
+    <div className='lds-dual-ring' />
+  )
 }
